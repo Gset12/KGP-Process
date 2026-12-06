@@ -1,0 +1,55 @@
+"estudo","n","d","correlacao","falhas","rejeicao_5pct","rejeicao_10pct"
+"nao_estacionario",50,5,"Exponencial",0,1,1
+"nao_estacionario",100,5,"Exponencial",0,1,1
+"nao_estacionario",250,5,"Exponencial",0,1,1
+"nao_estacionario",50,10,"Exponencial",0,1,1
+"nao_estacionario",100,10,"Exponencial",0,1,1
+"nao_estacionario",250,10,"Exponencial",0,1,1
+"nao_estacionario",50,20,"Exponencial",0,1,1
+"nao_estacionario",100,20,"Exponencial",0,1,1
+"nao_estacionario",250,20,"Exponencial",0,1,1
+"nao_estacionario",50,5,"Matérn 3/2",0,1,1
+"nao_estacionario",100,5,"Matérn 3/2",0,1,1
+"nao_estacionario",250,5,"Matérn 3/2",0,1,1
+"nao_estacionario",50,10,"Matérn 3/2",0,1,1
+"nao_estacionario",100,10,"Matérn 3/2",0,1,1
+"nao_estacionario",250,10,"Matérn 3/2",0,1,1
+"nao_estacionario",50,20,"Matérn 3/2",0,1,1
+"nao_estacionario",100,20,"Matérn 3/2",0,1,1
+"nao_estacionario",250,20,"Matérn 3/2",0,1,1
+"nao_estacionario",50,5,"Matérn 5/2",0,1,1
+"nao_estacionario",100,5,"Matérn 5/2",0,1,1
+"nao_estacionario",250,5,"Matérn 5/2",0,1,1
+"nao_estacionario",50,10,"Matérn 5/2",0,1,1
+"nao_estacionario",100,10,"Matérn 5/2",0,1,1
+"nao_estacionario",250,10,"Matérn 5/2",0,1,1
+"nao_estacionario",50,20,"Matérn 5/2",0,1,1
+"nao_estacionario",100,20,"Matérn 5/2",0,1,1
+"nao_estacionario",250,20,"Matérn 5/2",0,1,1
+"estacionario",50,5,"Exponencial",0,0.068,0.131
+"estacionario",100,5,"Exponencial",0,0.054,0.111
+"estacionario",250,5,"Exponencial",0,0.051,0.103
+"estacionario",50,10,"Exponencial",0,0.067,0.108
+"estacionario",100,10,"Exponencial",0,0.066,0.107
+"estacionario",250,10,"Exponencial",0,0.048,0.113
+"estacionario",50,20,"Exponencial",0,0.054,0.09
+"estacionario",100,20,"Exponencial",0,0.056,0.117
+"estacionario",250,20,"Exponencial",0,0.051,0.103
+"estacionario",50,5,"Matérn 3/2",0,0.063,0.121
+"estacionario",100,5,"Matérn 3/2",0,0.065,0.111
+"estacionario",250,5,"Matérn 3/2",0,0.052,0.101
+"estacionario",50,10,"Matérn 3/2",0,0.068,0.112
+"estacionario",100,10,"Matérn 3/2",0,0.06,0.102
+"estacionario",250,10,"Matérn 3/2",0,0.061,0.104
+"estacionario",50,20,"Matérn 3/2",0,0.062,0.123
+"estacionario",100,20,"Matérn 3/2",0,0.056,0.115
+"estacionario",250,20,"Matérn 3/2",0,0.05,0.107
+"estacionario",50,5,"Matérn 5/2",0,0.061,0.116
+"estacionario",100,5,"Matérn 5/2",0,0.038,0.095
+"estacionario",250,5,"Matérn 5/2",0,0.047,0.097
+"estacionario",50,10,"Matérn 5/2",0,0.05,0.105
+"estacionario",100,10,"Matérn 5/2",0,0.052,0.106
+"estacionario",250,10,"Matérn 5/2",0,0.06,0.105
+"estacionario",50,20,"Matérn 5/2",0,0.059,0.114
+"estacionario",100,20,"Matérn 5/2",0,0.047,0.088
+"estacionario",250,20,"Matérn 5/2",0,0.055,0.107

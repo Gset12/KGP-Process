@@ -1,0 +1,16 @@
+Package: kgp
+Type: Package
+Title: Quantile-Parametrized Kumaraswamy-Gaussian Process for Functional Data
+Version: 0.1.0
+Authors@R: person("Guilherme", "de Sousa Almeida", email = "g300758@dac.unicamp.br", role = c("aut", "cre"))
+Description: Distribuição Kumaraswamy reparametrizada pelo quantil, processo
+    Kumaraswamy-Gaussiano (cópula gaussiana), estimação por máxima
+    verossimilhança com quantil variando no tempo via B-splines, predição e
+    suavização pelo quantil condicional, intervalos assintóticos pelo método
+    delta, teste de Wald para estacionariedade, bandas simultâneas de
+    Bonferroni, seleção de K por BIC e resíduos de Rosenblatt.
+License: GPL (>= 2)
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats, splines, graphics, grDevices, utils
+Suggests: parallel
